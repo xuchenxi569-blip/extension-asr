@@ -1,0 +1,25 @@
+{
+  "name": "extension-asr-backend",
+  "version": "0.7.0",
+  "description": "Extension ASR 网关：WebSocket 代理流式语音识别",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.mjs",
+    "build:content": "node ../scripts/build-content.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "asr",
+    "websocket",
+    "chrome-extension"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}

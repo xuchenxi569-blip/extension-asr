@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+notion.json*
+node_modules/
+backend/archives/
+logs/
+runtime/
+*.before-*
+*.log
+*.zip
+*.dmg
+.DS_Store
+__pycache__/
